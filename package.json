@@ -16,12 +16,12 @@
   "dependencies": {
     "@astrojs/mdx": "^7.0.3",
     "@tailwindcss/vite": "^4.3.5",
-    "astro": "^7.4.13",
+    "astro": "^7.4.14",
     "tailwindcss": "^4.2.4"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
-    "playwright": "^1.65.1",
+    "playwright": "^1.65.2",
     "typescript": "^5.9.3"
   },
   "overrides": {
